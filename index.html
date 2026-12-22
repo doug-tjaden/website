@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regeneco — Build the Kingdom</title>
+<style>
+  :root {
+    --primary: #4A7538;
+    --accent: #4F9A2A;
+    --secondary: #6B6150;
+    --text: #474747;
+    --bg: #F2F0EA;
+    --orange: #D09020;
+    --white: #FFFFFF;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  header { background: var(--white); padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  .logo-img { height: 52px; width: auto; }
+  nav a { margin-left: 1.5rem; color: var(--primary); text-decoration: none; font-weight: 500; }
+  .donate-btn { background: var(--accent); color: white; padding: 0.65rem 1.25rem; border-radius: 6px; }
+  .hero { background: linear-gradient(rgba(74, 117, 56, 0.70), rgba(74, 117, 56, 0.58)), url('hero-children.jpg') center/cover no-repeat; color: white; padding: 6.5rem 2rem 5.5rem; text-align: center; }
+  .hero h1 { font-size: clamp(2.1rem, 5vw, 3.3rem); font-weight: 700; line-height: 1.15; max-width: 920px; margin: 0 auto 1.25rem; }
+  .movement-line { font-size: 1.25rem; opacity: 0.95; margin-bottom: 1.4rem; font-style: italic; }
+  .hero p.lead { font-size: 1.15rem; max-width: 740px; margin: 0 auto 2rem; opacity: 0.95; }
+  .cta { display: inline-block; background: var(--orange); color: white; padding: 0.95rem 1.9rem; border-radius: 6px; font-weight: 600; text-decoration: none; }
+  section { padding: 4.5rem 2rem; max-width: 1120px; margin: 0 auto; }
+  .section-label { color: var(--accent); font-weight: 600; letter-spacing: 0.8px; font-size: 0.88rem; text-transform: uppercase; margin-bottom: 0.5rem; }
+  h2 { font-size: clamp(1.8rem, 4vw, 2.45rem); color: var(--primary); margin-bottom: 1rem; }
+  .principles { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
+  .principle-card { background: white; border-radius: 10px; padding: 1.6rem; border-top: 4px solid var(--accent); box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+  .principle-card h3 { color: var(--primary); margin-bottom: 0.5rem; }
+  .counterfeit { color: var(--secondary); font-size: 0.95rem; margin-top: 0.6rem; font-style: italic; }
+  footer { background: var(--primary); color: white; text-align: center; padding: 2.5rem 1rem; }
+</style>
+</head>
+<body>
+  <header>
+    <img src="regeneco-logo.png" alt="Regeneco" class="logo-img">
+    <nav>
+      <a href="#principles">Principles</a>
+      <a href="#begin">Begin</a>
+      <a href="https://regeneco.org/donate/" class="donate-btn">Donate</a>
+    </nav>
+  </header>
+  <section class="hero">
+    <div class="movement-line">Seeing what we were never taught to see. Living the way we were always meant to live.</div>
+    <h1>We live in a Kingdom set apart from the world.</h1>
+    <p class="lead">We turn to God’s principles and ways of managing Kingdom resources to build it on earth as it is in heaven. (Matthew 6:10)</p>
+    <a href="https://eco.regeneco.org/?take=1" class="cta">Take the first steps</a>
+  </section>
+  <section id="principles">
+    <div class="section-label">The Five Principles</div>
+    <h2>One design. Infinitely scalable.</h2>
+    <div class="principles">
+      <div class="principle-card"><h3>Abundance</h3><p>God’s Creation produces more than enough when stewarded according to His ways.</p><div class="counterfeit">Instead of scarcity</div></div>
+      <div class="principle-card"><h3>Stewardship</h3><p>We manage what belongs to God for His Kingdom purposes.</p><div class="counterfeit">Instead of ownership and control</div></div>
+      <div class="principle-card"><h3>Cooperation</h3><p>We work together as image-bearers to cultivate and keep what God has given.</p><div class="counterfeit">Instead of competition</div></div>
+      <div class="principle-card"><h3>Identity</h3><p>We are restored as God’s image-bearers.</p><div class="counterfeit">Instead of identity theft</div></div>
+      <div class="principle-card"><h3>Sustainability</h3><p>We build with generational momentum.</p><div class="counterfeit">Instead of fragility</div></div>
+    </div>
+  </section>
+  <footer>
+    <p>Regeneco — Empowering followers of Jesus to build God’s Kingdom on earth as it is in heaven.</p>
+  </footer>
+</body>
+</html>
